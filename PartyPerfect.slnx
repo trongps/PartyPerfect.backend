@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PartyPerfect.Api/PartyPerfect.Api.csproj" />
+    <Project Path="src/PartyPerfect.Application/PartyPerfect.Application.csproj" />
+    <Project Path="src/PartyPerfect.Domain/PartyPerfect.Domain.csproj" />
+    <Project Path="src/PartyPerfect.Infrastructure/PartyPerfect.Infrastructure.csproj" />
+  </Folder>
+</Solution>
